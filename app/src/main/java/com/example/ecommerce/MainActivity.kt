@@ -113,9 +113,9 @@ data class Product(
     val id: Int,
     val name: String,
     val brand: String,
-    val price: Int,  // Halkan hadda waa Int halkii uu ahaan lahaa String
+    val price: Int,  // Halkan hadda waa Int hal
     val imageRes: Int
-)
+) 
 
 
 data class CartItem(

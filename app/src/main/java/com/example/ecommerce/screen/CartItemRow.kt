@@ -85,7 +85,11 @@ fun CartItemRow(
                 ) {
                     IconButton(
                         onClick = {
-                            if (cartItem.quantity > 1) onQuantityChange(cartItem.quantity - 1)
+                            if (cartItem.quantity > 1) {
+                                onQuantityChange(cartItem.quantity - 1)
+                            } else {
+                                onRemove()
+                            }
                         },
                         modifier = Modifier
                             .size(32.dp)
@@ -93,6 +97,7 @@ fun CartItemRow(
                     ) {
                         Icon(Icons.Default.Remove, contentDescription = "Decrease", tint = Color.White)
                     }
+
 
                     Text(
                         cartItem.quantity.toString(),
